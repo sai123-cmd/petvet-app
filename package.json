@@ -1,0 +1,13 @@
+{
+  "name": "petvet-app",
+  "version": "1.0.0",
+  "description": "PetVet - 在线宠物医疗咨询平台",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js"
+  },
+  "keywords": ["pet", "vet", "medical", "consultation", "healthcare"],
+  "author": "Pet Smart Hardware Team - Leo",
+  "license": "MIT"
+}
